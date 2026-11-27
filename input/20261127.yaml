@@ -1,0 +1,59 @@
+---
+global:
+    threads: ENV[Threads,15] # Set by the ENV var Threads if exists; 20 otherwise
+    color: yellow
+#    style: parallel
+#    style: holes
+#    style: filledcurve
+planes:
+  - A60;angle;60;0
+  - B60;connected;A60;0;A60;2;A60;2;0
+  - C60;freeform;A60;0;A60;1;A60;2;B60;1
+  - A6030;angle;60;-30
+  - B6030;connected;A6030;0;A6030;2;A6030;2;0
+  - C6030;freeform;A6030;0;A6030;1;A6030;2;B6030;1
+  - A6045;angle;60;-45
+  - B6045;connected;A6045;0;A6045;2;A6045;2;0
+  - C6045;freeform;A6045;0;A6045;1;A6045;2;B6045;1
+  - A6060;angle;60;-60
+  - B6060;connected;A6060;0;A6060;2;A6060;2;0
+  - C6060;freeform;A6060;0;A6060;1;A6060;2;B6060;1
+  - A6090;angle;60;-90
+  - B6090;connected;A6090;0;A6090;2;A6090;2;0
+  - C6090;freeform;A6090;0;A6090;1;A6090;2;B6090;1
+
+  - A6090P;angle;60;90
+  - B6090P;connected;A6090P;0;A6090P;2;A6090P;2;0
+  - C6090P;freeform;A6090P;0;A6090P;1;A6090P;2;B6090P;1
+
+  - A60120;angle;60;-120
+  - B60120;connected;A60120;0;A60120;2;A60120;2;0
+  - C60120;freeform;A60120;0;A60120;1;A60120;2;B60120;1
+
+pages:
+  -
+    - pagename;20261127 | 1
+    - rotatepage;0
+    - background;darkgray
+    - condensed;net3s;C6030|1;0;2|0;2;3||color;yellow
+    - condensed;net3s;C6045|1;0;2|0;2;3||color;red
+    - condensed;net3s;C6060|1;0;2|0;2;3||color;white
+    - condensed;net3s;C6090|1;0;2|0;2;3||color;white
+    - condensed;net3s;C6090P|1;0;2|0;2;3||color;white
+  -
+    - pagename;20261127 | 2
+    - rotatepage;0
+    - background;darkgray
+    - condensed;net3s;C60120|1;0;2|0;2;3||color;silver
+    - condensed;net3s;C6090|1;0;2|0;2;3||color;white
+    - condensed;net3s;C6060|1;0;2|0;2;3||color;yellow
+    - condensed;net3s;C6030|1;0;2|0;2;3||color;orange
+    - condensed;net3s;C60|1;0;2|0;2;3||color;red
+  -
+    - pagename;20261127 | 2a
+    - rotatepage;0
+    - background;darkgray
+    - condensed;net3s;C6090|1;0;2|0;2;3||color;white
+    - condensed;net3s;C6060|1;0;2|0;2;3||color;red
+    - condensed;net3s;C6030|1;0;2|0;2;3||color;white
+    - condensed;net3s;C60|1;0;2|0;2;3||color;red
