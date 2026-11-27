@@ -2,6 +2,7 @@
 global:
     threads: ENV[Threads,15] # Set by the ENV var Threads if exists; 20 otherwise
     color: yellow
+    fontcolor: yellow
 #    style: parallel
 #    style: holes
 #    style: filledcurve
@@ -30,6 +31,8 @@ planes:
   - B60120;connected;A60120;0;A60120;2;A60120;2;0
   - C60120;freeform;A60120;0;A60120;1;A60120;2;B60120;1
 
+  - r12;regular;12;0
+
 pages:
   -
     - pagename;20261127 | 1
@@ -57,3 +60,25 @@ pages:
     - condensed;net3s;C6060|1;0;2|0;2;3||color;red
     - condensed;net3s;C6030|1;0;2|0;2;3||color;white
     - condensed;net3s;C60|1;0;2|0;2;3||color;red
+  -
+    - pagename;20261127 | 3a | 77 v1
+    - background;darkgray
+    - condensed;net3s;r12|5;3;0|3;0;10||threads;16
+    - condensed;net3s;r12|11;9;0|9;0;4||shiftY;-0.25;color;red;threads;16
+  -
+    - pagename;20261127 | 3b | 77 v2
+    - background;darkgray
+    - condensed;net3s;r12|5;3;0|3;0;10||threads;16
+    - condensed;net3s;r12|4;2;0|2;0;9||color;red;threads;16
+  -
+    - pagename;20261127 | 3c | 777 v1
+    - background;darkgray
+    - condensed;net3s;r12|6;4;0|4;0;11||threads;16;color;yellow
+    - condensed;net3s;r12|5;3;0|3;0;10||threads;16;color;orange
+    - condensed;net3s;r12|4;2;0|2;0;9||color;red;threads;16
+  -
+    - pagename;20261127 | 3d | 777 v2
+    - background;darkgray
+    - condensed;net3s;r12|7;5;0|5;0;12||threads;16;color;yellow
+    - condensed;net3s;r12|5;3;0|3;0;10||threads;16;color;orange
+    - condensed;net3s;r12|3;1;0|1;0;8||color;red;threads;16
