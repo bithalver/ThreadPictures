@@ -1,0 +1,14 @@
+global:
+    background: darkgreen
+    fontcolor: white
+    color: lightgreen
+    threads: 20
+planes:
+  - g;grid3;80;80
+  - g_;connected;0;0;0;1;g;0;1
+pages:
+  -
+    - pagename;2026 12 24 | 1
+    - condensed;net3s;g;0002;0804;0006|color;lightgreen;lastthread;8|color;lightgreen;firstthread;12|color;white;style;9,11|color;yellow;style;10
+    - condensed;net3s;g;0200;1002;0204|color;lightgreen;lastthread;7|color;lightgreen;firstthread;13|color;white;style;8,12|color;yellow;style;9,11|color;red;style;10
+    - condensed;net3s;g;0402;1204;0406|color;lightgreen;lastthread;6|color;lightgreen;firstthread;14|color;white;style;7,13|color;yellow;style;8,12|color;red;style;9,11|color;black;style;10
